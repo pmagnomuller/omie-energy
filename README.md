@@ -10,6 +10,9 @@ It provides CLI commands to:
 
 Built on the [`OMIEData`](https://pypi.org/project/OMIEData/) Python library — the same source used in the [grid-pulse](../grid-pulse) project.
 
+
+**Writeup:** [OpenClaw on My Homelab](https://pedro-muller.com/homelab/openclaw-on-my-homelab/) on my blog (how these energy skills fit the agent).
+
 ## Requirements
 
 - Python 3.9+
